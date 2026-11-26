@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#0f1115" />
+  <rect x="20" y="20" width="472" height="472" rx="92" stroke="#262b36" stroke-width="6" />
+  <!-- Subtle engineering grid lines -->
+  <path d="M128 60v392M256 60v392M384 60v392M60 128h392M60 256h392M60 384h392" stroke="#181b22" stroke-width="2" />
+  <!-- Isometric CAD Cube -->
+  <polygon points="256,104 388,180 256,256 124,180" fill="#181b22" stroke="#10b981" stroke-width="14" stroke-linejoin="round" />
+  <polygon points="124,180 256,256 256,408 124,332" fill="#12161d" stroke="#10b981" stroke-width="14" stroke-linejoin="round" />
+  <polygon points="388,180 388,332 256,408 256,256" fill="#0f1319" stroke="#10b981" stroke-width="14" stroke-linejoin="round" />
+  <!-- Internal datum axes -->
+  <circle cx="256" cy="256" r="14" fill="#f59e0b" />
+  <!-- Vernier Caliper / Dimension Witness Accents -->
+  <path d="M92 146L92 366" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" />
+  <path d="M78 158H106M78 354H106" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" />
+  <path d="M420 146L420 290" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" />
+  <path d="M406 158H434M406 278H434" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" />
+</svg>
